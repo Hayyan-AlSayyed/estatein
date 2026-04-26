@@ -1,0 +1,114 @@
+.cta-section {
+  position: relative;
+  z-index: 5;
+  padding: 100px 0;
+}
+
+.cta-section .CTA1 {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+  object-fit: cover;
+}
+
+.cta-section .CTA2 {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+  object-fit: cover;
+}
+
+.cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.cta-content .info-side {
+  max-width: 1154px;
+  flex: 1;
+}
+
+.cta-section .info-side h3 {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 150%;
+  color: var(--white);
+}
+
+.cta-section .info-side p {
+  color: var(--text-grey);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+}
+
+.CTA-button a {
+  color: var(--white);
+}
+
+
+@media (max-width:1440px) {
+  .cta-section {
+  padding: 60px 0;
+}
+
+
+.cta-content .info-side {
+  max-width: 979px;
+}
+
+.cta-section .info-side h3 {
+  font-size: 38px;
+}
+
+.cta-section .info-side p {
+  font-size: 16px;
+}
+
+}
+
+
+@media (max-width:992px) {
+  .cta-section {
+  padding: 50px 0px;
+  overflow: hidden;
+}
+
+.cta-section .CTA1 {
+  top: 0;
+  width: 60%;
+}
+
+.cta-section .CTA2 {
+  width: 60%;
+}
+
+.cta-content {
+  flex-direction: column;
+  gap: 30px;
+}
+.button-side  {
+  width: 100%;
+  .CTA-button {
+    width: 100%;
+  }
+}
+
+
+.cta-content .info-side {
+  max-width: 1154px;
+}
+
+.cta-section .info-side h3 {
+  font-size: 28px;
+}
+
+.cta-section .info-side p {
+  color: var(--text-grey);
+  font-size: 14px;
+}
+}

@@ -1,0 +1,70 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  border-radius: var(--border-radius-small);
+  font-family: inherit;
+  font-weight: 500;
+  transition: var(--transition-smooth);
+  outline: none;
+}
+
+.btn--primary {
+  background-color: var(--primary-color);
+  color: var(--text-white);
+}
+
+.btn--primary:hover {
+  background-color: var(--secondary-color);
+  transform: scale(1.05);
+
+}
+.btn--outline {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  border: var(--border-color) 3px solid;
+
+}
+.btn--outline:hover {
+  background-color: var(--grey-15);
+  transform: scale(1.05);
+}
+.btn--secondary {
+  background-color: var(--grey-10);
+  color: var(--text-white);
+  border: var(--border-color) 3px solid;
+
+}
+.btn--secondary:hover {
+  background-color: var(--bg-dark);
+  transform: scale(1.05);
+}
+
+.btn--sm {
+  padding: 14px;
+  font-size: 14px;
+}
+
+.btn--md {
+  padding: 18px 24px;
+  font-size: 18px;
+}
+
+.btn--lg {
+  padding: 18px 54px;
+  font-size: 18px;
+}
+
+
+@media (max-width:1440px) {
+ nav .logo {
+  width: 113px;
+  height: 34px;
+ }
+  .btn--md {
+  padding: 14px 20px;
+  font-size: 14px;
+}
+}

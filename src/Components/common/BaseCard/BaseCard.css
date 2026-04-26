@@ -1,0 +1,5 @@
+.base-card {
+  background-color: var(--grey-10);
+  border: var(--border-width-main) var(--border-color) solid;
+  border-radius: var(--border-radius-main);
+}

@@ -1,0 +1,187 @@
+.testimonial-card {
+  padding: 50px;
+  background-color: var(--bg-dark);
+  border: var(--border-color) var(--border-width-main) solid;
+  height: 100%;
+  border-radius: var(--border-radius-main);
+}
+
+.testimonial-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.stars-wrapper {
+  background-color: var(--grey-10);
+  width: 44px;
+  height: 44px;
+  border: var(--border-width-main) var(--border-color) solid;
+  border-radius: var(--rad-half);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: gold-pulse 3s infinite ease-in-out;
+
+}
+.testimonial-card__info {
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+.testimonial-card__info .title-info {
+font-weight: 600;
+font-size: 24px;
+line-height: 150%;
+color: var(--white);
+margin-bottom: 14px;
+}
+.testimonial-card__info .description-info {
+font-weight: 500;
+font-size: 18px;
+line-height: 150%;
+
+color: var(--white);
+}
+.testimonial-card__footer-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.testimonial-card__footer-info .customerInfo {
+  flex: 1;
+}
+.testimonial-card__footer-info .customerInfo h3 {
+font-weight: 500;
+font-size: 20px;
+line-height: 150%;
+color: var(--white);
+}
+
+.testimonial-card__footer-info .customerInfo p {
+font-weight: 500;
+font-size: 18px;
+line-height: 150%;
+color: var(--text-grey);
+}
+
+.testimonial-card__footer-info .customerImage {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--rad-half);
+  overflow: hidden;
+    transition: var(--transition-smooth);
+}
+.testimonial-card:hover .testimonial-card__footer-info .customerImage {
+  transform: scale(2);
+  margin-right: 50px;
+}
+
+.testimonial-card__footer-info .customerImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+@media (max-width:1440px) {
+.testimonial-card {
+  padding: 40px;
+}
+.testimonial-rating {
+  gap: 8px;
+}
+.stars-wrapper {
+  width: 38px;
+  height: 36px;
+}
+.testimonial-card__info {
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+.testimonial-card__info .title-info {
+font-size: 20px;
+margin-bottom: 10px;
+}
+.testimonial-card__info .description-info {
+font-size: 16px;
+}
+.testimonial-card__footer-info {
+  gap: 10px;
+}
+
+.testimonial-card__footer-info .customerInfo h3 {
+font-size: 18px;
+}
+
+.testimonial-card__footer-info .customerInfo p {
+font-size: 15px;
+}
+
+.testimonial-card__footer-info .customerImage {
+  width: 50px;
+  height: 50px;
+}
+
+}
+
+
+@media (max-width:992px) {
+  .testimonial-card {
+  padding: 30px;
+}
+.testimonial-rating {
+  gap: 8px;
+}
+.stars-wrapper {
+  width: 30px;
+  height: 30px;
+}
+.testimonial-card__info {
+  margin-bottom: 24px;
+  margin-top: 24px;
+}
+.testimonial-card__info .title-info {
+font-size: 18px;
+margin-bottom: 6px;
+}
+.testimonial-card__info .description-info {
+font-size: 14px;
+}
+.testimonial-card__footer-info {
+  gap: 10px;
+}
+
+.testimonial-card__footer-info .customerInfo h3 {
+font-size: 16px;
+}
+
+.testimonial-card__footer-info .customerInfo p {
+font-size: 14px;
+}
+
+.testimonial-card__footer-info .customerImage {
+  width: 50px;
+  height: 50px;
+}
+
+}
+
+
+
+
+/* الأنميشن الذي يغير لون الخلفية */
+@keyframes gold-pulse {
+  0% {
+    background-color: var(--grey-10);
+  }
+  50% {
+    background-color: #ffd90034;
+  }
+  100% {
+    background-color: var(--grey-10);
+  }
+}
+
+.stars-wrapper:nth-child(2) { animation-delay: 0.2s; }
+.stars-wrapper:nth-child(3) { animation-delay: 0.4s; }
+.stars-wrapper:nth-child(4) { animation-delay: 0.6s; }
+.stars-wrapper:nth-child(5) { animation-delay: 0.8s; }

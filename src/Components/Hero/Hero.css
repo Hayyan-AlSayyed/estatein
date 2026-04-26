@@ -1,0 +1,250 @@
+.hero-wrapper.container {
+  width: 100%;
+  gap: 80px;
+  align-items: center;
+}
+
+.hero-content-side {
+  padding: 20px;
+  padding-right: 0;
+  padding-left: 162px;
+
+}
+
+.hero-content-side header,
+.hero-buttons,
+.hero-stats-grid {
+  max-width: 758px;
+
+}
+
+.hero-wrapper .hero-content-side  .title-content__title {
+  font-weight: 600;
+  font-size: 60px;
+  line-height: 120%;
+  color: var(--white);
+}
+
+.hero-wrapper .hero-content-side .title-content__description {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  color: var(--text-grey);
+  margin-top: 24px;
+}
+
+.hero-buttons {
+  margin-top: 60px;
+  margin-bottom: 60px;
+  display: flex;
+  gap: 20px;
+}
+
+.hero-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  .stat-item {
+    background-color: var(--grey-10);
+    padding: 16px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    border: var(--border-color) var(--border-width-main) solid;
+    border-radius: var(--border-radius-main);
+    transition: var(--transition-smooth);
+    .stat-value {
+      font-weight: 700;
+      font-size: 40px;
+      line-height: 150%;
+      color: var(--white);
+    }
+
+    .stat-label {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 150%;
+      color: var(--text-grey);
+    }
+  }
+}
+.stat-item:hover {
+  background-color: var(--primary-color);
+}
+
+.hero-image-side {
+  background-color: var(--grey-10);
+  background-image: url(../../assets/imgs/HeroAbstract.png), linear-gradient(238.21deg, rgb(42, 33, 63, 0.5) 8.76%, rgba(25, 25, 25, 0) 50.09%);
+  background-size: cover;
+  height: 100%;
+
+  .main-hero-img {
+    width: 100%;
+  }
+}
+
+.hero-section {
+  position: relative;
+}
+
+.hero-section .hero-circle {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-25%);
+  animation: rotate 10s linear infinite;
+}
+
+@media (max-width:1440px) {
+  .hero-wrapper.container {
+  gap: 60px;
+}
+
+.hero-content-side {
+  padding-left: 80px;
+}
+
+.hero-content-side header,
+.hero-buttons,
+.hero-stats-grid {
+  max-width: 610px;
+
+}
+
+.hero-wrapper .hero-content-side  .title-content__title {
+  font-size: 46px;
+}
+
+.hero-wrapper .hero-content-side .title-content__description {
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+.hero-buttons {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  gap: 16px;
+}
+
+.hero-stats-grid {
+  gap: 16px;
+
+  .stat-item {
+    padding: 14px 20px;
+    .stat-value {
+      font-size: 30px;
+    }
+
+    .stat-label {
+      font-size: 16px;
+    }
+  }
+}
+
+
+
+.hero-section {
+  position: relative;
+}
+.hero-section .hero-circle {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-25%);
+}
+
+.hero-circle img {
+  width: 129px;
+  height: 129px;
+}
+}
+
+
+
+@media (max-width:992px) {
+ .hero-wrapper.container {
+  /* gap: 80px; */
+  padding-top: 40px;
+}
+
+.hero-content-side {
+  padding: 0px;
+  order: 2;
+  margin: 0 auto;
+}
+
+.hero-content-side header,
+.hero-buttons,
+.hero-stats-grid {
+  max-width: 758px;
+
+}
+
+.hero-wrapper .hero-content-side  .title-content__title {
+  font-size: 28px;
+}
+
+.hero-wrapper .hero-content-side .title-content__description {
+  font-size: 14px;
+  margin-top: 16px;
+}
+
+.hero-buttons {
+  margin-top: 40px;
+  margin-bottom: 40px;
+  gap: 16px;
+  flex-direction: column;
+}
+
+.hero-stats-grid {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  text-align: center;
+& > :nth-child(3) {
+    grid-column: span 2;
+  }
+  .stat-item {
+    padding: 16px 16px;
+    .stat-value {
+      font-size: 24px;
+    }
+
+    .stat-label {
+      font-size: 14px;
+    }
+  }
+}
+.hero-image-side {
+  border-radius: var(--border-radius-main);
+}
+
+.hero-section .hero-circle {
+        top: 23%;
+        left: 10%;
+}
+.hero-circle img {
+  width: 117px;
+  height: 117px;
+}
+}
+
+
+
+@keyframes rotate {
+  0% {
+    transform: translateX(-25%) rotate(0deg);
+  }
+  25% {
+    transform: translateX(-25%) rotate(90deg);
+  }
+  50% {
+    transform: translateX(-25%) rotate(180deg);
+  }
+  75% {
+    transform: translateX(-25%) rotate(270deg);
+  }
+  100% {
+    transform: translateX(-25%) rotate(360deg);
+  }
+}

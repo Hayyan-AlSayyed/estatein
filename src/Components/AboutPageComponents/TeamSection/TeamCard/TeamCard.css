@@ -1,0 +1,193 @@
+.team-card {
+  padding: 30px;
+  border: var(--border-width-main) var(--border-color) solid;
+  border-radius: var(--border-radius-main);
+  transition: var(--transition-smooth-slow);
+
+  .image-container {
+    border-radius: var(--border-radius-main);
+    overflow: hidden;
+    max-width: 316px;
+    height: 253px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  .member-info {
+    margin-bottom: 24px;
+
+    h3 {
+      font-weight: 600;
+      font-size: 24px;
+      line-height: 28px;
+      text-align: center;
+      color: var(--white);
+      margin-bottom: 6px;
+
+    }
+
+    p {
+      font-style: 500;
+      font-size: 18px;
+      line-height: 24px;
+      text-align: center;
+      color: var(--text-grey);
+    }
+  }
+}
+
+.image-container img {
+  transition: var(--transition-smooth-slow);
+}
+
+.team-card:hover .image-container img {
+  transform: scale(1.2);
+}
+
+.team-card:hover {
+  box-shadow: 3px 3px 5px 1px var(--primary-color);
+}
+.twitter-icon {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform: translate(-50%, 100%);
+  background-color: var(--primary-color);
+  width: 76px;
+  height: 52px;
+  border-radius: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-form input {
+  width: 100%;
+  padding: 22px 24px;
+  border-radius: 100px;
+  background-color: var(--grey-10);
+  border: var(--border-width-main) var(--border-color) solid;
+
+}
+
+.input-form input::placeholder {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--white);
+}
+
+.input-form .submit-icon {
+  position: absolute;
+  right: 20px;
+  bottom: 50%;
+  transform: translateY(50%);
+  cursor: pointer;
+  background-color: red;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width:1440px) {
+  .team-card {
+    padding: 24px;
+
+    .image-container {
+      width: 100%;
+      max-width: 257px;
+      height: 220px;
+    }
+
+    .member-info {
+      margin-bottom: 20px;
+
+      h3 {
+        font-size: 20px;
+        margin-bottom: 4px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .twitter-icon {
+    width: 60px;
+    height: 40px;
+  }
+
+  .input-form input {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .input-form input::placeholder {
+    font-size: 16px;
+  }
+
+  .input-form .submit-icon {
+    width: 36px;
+    height: 36px;
+    right: 15px;
+
+  }
+
+  .input-form .submit-icon img {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+
+@media (max-width:1440px) {
+  .team-card {
+    padding: 20px;
+
+    .image-container {
+      max-width: 318px;
+      height: 268px;
+    }
+
+    .member-info {
+      margin-bottom: 16px;
+
+      h3 {
+        font-size: 18px;
+        margin-bottom: 2px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .twitter-icon {
+    width: 60px;
+    height: 40px;
+    bottom: 45%;
+  }
+
+  .input-form input::placeholder {
+    font-size: 14px;
+  }
+
+  .input-form .submit-icon {
+    width: 48px;
+    height: 48px;
+
+  }
+
+}
