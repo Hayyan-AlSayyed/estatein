@@ -17,7 +17,6 @@ const TestimonialsSection = () => {
             <TestimonialCard key={test.id} testimonial={test} />
           ))}
         </GenericSlider>
-
       </div>
     </section>
   );
