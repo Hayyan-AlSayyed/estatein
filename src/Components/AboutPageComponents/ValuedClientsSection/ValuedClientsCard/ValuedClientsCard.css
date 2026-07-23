@@ -1,0 +1,89 @@
+.valued-card {
+  padding: 50px;
+  box-shadow: 0px 0px 0px 8px #191919;
+    border: var(--border-width-main) var(--border-color) solid;
+  border-radius: var(--border-radius-main);
+
+  .title-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .title  {
+p {    font-family: Urbanist;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+color: var(--text-grey);
+margin-bottom: 6px;
+}
+h3 {
+  color: var(--white);
+  font-family: Urbanist;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 30px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+  }
+}
+}
+
+
+.domain-category .domain-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.domain-title span,
+.category-title span {
+  color: var(--text-grey);
+  font-family: Urbanist;
+font-weight: 500;
+font-style: Medium;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+
+.domain h3,
+.category h3 {
+  color: var(--white);
+  font-family: Urbanist;
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+
+.opinion {
+  padding: 30px;
+  border: var(--border-width-main) var(--border-color) solid;
+  border-radius: var(--border-radius-main);
+}
+
+.opinion-title h3 {
+font-weight: 500;
+font-size: 18px;
+line-height: 150%;
+color: var(--text-grey);
+margin-bottom: 14px;
+}
+
+.opinion-description p {
+  color: var(--white);
+font-weight: 500;
+font-size: 18px;
+line-height: 150%;
+
+}

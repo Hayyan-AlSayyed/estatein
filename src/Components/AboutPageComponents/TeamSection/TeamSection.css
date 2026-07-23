@@ -1,0 +1,52 @@
+.team-section  {
+
+  max-width: 1596px;
+  width: 95%;
+  .section-header__badge-side {
+    display: none;
+  }
+
+  .section-header__title-side {
+    max-width: 1297px
+  };
+
+  .team-members {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 30px;
+  }
+}
+
+
+@media (max-width:1440px) {
+  .team-section  {
+
+  max-width: 1280px;
+
+
+  .section-header__title-side {
+    max-width: 1030px
+  };
+
+  .team-members {
+  gap: 20px;
+  }
+}
+
+}
+@media (max-width:992px) {
+.team-section  {
+  .team-members {
+  grid-template-columns: 1fr;
+  gap: 20px;
+  }
+}
+
+}
+
+
+@media (max-width:391px) {
+  .team-section {
+    max-width: 358px;
+  }
+}

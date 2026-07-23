@@ -1,0 +1,35 @@
+.experience .section-header__badge-side {
+  display: none;
+}
+
+
+.experience .section-header__title-side {
+  max-width: 1297px;
+}
+
+
+.experience-cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px 50px;
+}
+
+
+@media (max-width:1440px) {
+  .experience .section-header__title-side {
+  max-width: 1029px;
+}
+
+
+.experience-cards {
+  gap: 20px 40px;
+}
+}
+
+
+@media (max-width:992px) {
+.experience-cards {
+  gap: 30px;
+  grid-template-columns: 1fr;
+}
+}

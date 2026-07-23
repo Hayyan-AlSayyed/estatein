@@ -1,0 +1,36 @@
+.about  {
+  max-width: 1596px;
+  margin: 100px auto;
+  width: 95%;
+}
+
+.about .hero-buttons {
+  display: none;
+}
+.about .hero-wrapper .hero-content-side {
+  padding: 0;
+}
+
+.about .hero-stats-grid {
+  margin-top: 80px;
+}
+
+
+@media (max-width:1440px) {
+.about {
+    max-width: 1280px;
+  margin: 70px auto;
+}
+}
+@media (max-width:992px) {
+  .about  {
+  margin: 50px auto;
+  .hero-wrapper.container {
+    padding-top: 0;
+  }
+  .hero-stats-grid {
+    margin-top: 40px;
+  }
+}
+
+}

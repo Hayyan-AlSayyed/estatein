@@ -1,0 +1,11 @@
+.valued-clients .slider-viewport {
+--items-to-show: 2;
+}
+.valued-clients .slider-track {
+  padding: 5px 0;
+}
+
+
+.valued-clients .slider-item {
+  padding-right: 25px;
+}
